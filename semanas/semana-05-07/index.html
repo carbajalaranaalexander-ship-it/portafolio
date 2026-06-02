@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semanas 05-07 - Arquitectura SPA y Hooks | Portafolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background-color: #0f172a;
+        }
+    </style>
+</head>
+
+<body class="text-slate-100 font-sans antialiased min-h-screen p-4 md:p-8">
+
+    <div class="max-w-5xl mx-auto">
+        <a href="../../index.html"
+            class="inline-flex items-center text-xs font-semibold text-indigo-400 hover:text-indigo-300 gap-1 mb-8 transition">
+            &larr; Volver al Panel de Inicio
+        </a>
+
+        <header class="border-b border-slate-800 pb-6 mb-8">
+            <span
+                class="bg-indigo-500/10 text-indigo-400 text-xs font-mono font-bold tracking-widest uppercase px-3 py-1 rounded-md border border-indigo-500/20">
+                Módulos Avanzados
+            </span>
+            <h1 class="text-3xl md:text-4xl font-extrabold tracking-tight text-white mt-3">
+                Arquitectura de Componentes SPA y Estado Reactivo
+            </h1>
+            <p class="text-slate-400 text-sm mt-2 max-w-3xl font-light">
+                Consolidación de las Semanas 05 a 07: Transición desde la maquetación web tradicional hacia la
+                ingeniería de interfaces reactivas basadas en componentes modulares, enrutamiento asíncrono y flujos de
+                datos optimizados.
+            </p>
+        </header>
+
+        <main class="space-y-6">
+
+            <article
+                class="bg-slate-900/40 border border-slate-800 rounded-2xl p-6 hover:border-slate-700/80 transition">
+                <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800/60 pb-3 mb-4">
+                    <div class="flex items-center gap-3">
+                        <span class="bg-indigo-600 text-white font-mono font-bold text-xs px-2.5 py-1 rounded-md">SEM
+                            05</span>
+                        <h2 class="text-lg font-bold text-slate-200">Arquitectura de Software Orientada a Componentes
+                        </h2>
+                    </div>
+                    <span
+                        class="text-[11px] bg-slate-800 text-slate-400 font-mono px-2 py-0.5 rounded border border-slate-700/50">Client-Side
+                        Rendering</span>
+                </div>
+
+                <p class="text-xs text-slate-400 font-light leading-relaxed mb-4">
+                    Abandono del paradigma tradicional de páginas enlazadas por el modelo **SPA**. Estructuración de
+                    aplicaciones mediante bloques de código reutilizables y aislados (Componentes) utilizando
+                    extensiones de sintaxis como JSX.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+                    <div class="bg-slate-950 p-4 rounded-xl border border-slate-800">
+                        <h4 class="font-semibold text-indigo-400 mb-2">Fundamentos Técnicos Analizados</h4>
+                        <ul class="list-disc list-inside space-y-1.5 text-slate-400 font-light">
+                            <li>Diferenciación entre renderizado del lado del servidor (SSR) y del lado del cliente
+                                (CSR).</li>
+                            <li>Flujo de datos unidireccional utilizando <strong class="text-slate-200">PROPS</strong>.
+                            </li>
+                            <li>Composición y encapsulamiento avanzado de layouts mediante <strong
+                                    class="text-slate-200">CHILDREN</strong>.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-slate-950 p-4 rounded-xl border border-slate-800">
+                        <h4 class="font-semibold text-indigo-400 mb-2">Estrategias de Estilización Modular</h4>
+                        <p class="text-slate-400 font-light leading-relaxed">
+                            Implementación y comparación de metodologías de diseño aislado para componentes: Inline
+                            Styles, hojas de estilo CSS nativas, <code class="text-rose-400">CSS Modules</code> para
+                            evitar colisiones de nombres en el DOM, y soluciones CSS-in-JS.
+                        </p>
+                    </div>
+                </div>
+            </article>
+
+            <article
+                class="bg-slate-900/40 border border-slate-800 rounded-2xl p-6 hover:border-slate-700/80 transition">
+                <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800/60 pb-3 mb-4">
+                    <div class="flex items-center gap-3">
+                        <span class="bg-indigo-600 text-white font-mono font-bold text-xs px-2.5 py-1 rounded-md">SEM
+                            06</span>
+                        <h2 class="text-lg font-bold text-slate-200">Enrutamiento Dinámico, Formularios y Consumo de
+                            APIs</h2>
+                    </div>
+                    <span
+                        class="text-[11px] bg-slate-800 text-slate-400 font-mono px-2 py-0.5 rounded border border-slate-700/50">HTTP
+                        / Axios</span>
+                </div>
+
+                <p class="text-xs text-slate-400 font-light leading-relaxed mb-4">
+                    Transformación de la UI en un entorno dinámico capaz de comunicarse con servidores y microservicios
+                    backend de forma asíncrona mediante el protocolo HTTP.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+                    <div class="bg-slate-950 p-4 rounded-xl border border-slate-800">
+                        <h4 class="font-semibold text-indigo-400 mb-2">Control de Flujos e Interactividad</h4>
+                        <ul class="list-disc list-inside space-y-1.5 text-slate-400 font-light">
+                            <li>Manejo de eventos nativos del framework y renderizado condicional/iterativo de datos.
+                            </li>
+                            <li>Gestión controlada de formularios de usuario y validación de estados de envío.</li>
+                            <li>Configuración de <strong class="text-slate-200">Routing Dinámico</strong> para simular
+                                múltiples vistas en un solo archivo.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-slate-950 p-4 rounded-xl border border-slate-800">
+                        <h4 class="font-semibold text-indigo-400 mb-2">Integración Backend (Lab 06A)</h4>
+                        <p class="text-slate-400 font-light leading-relaxed">
+                            Uso avanzado de programación asíncrona (<code class="text-rose-400">Async/Await</code> y
+                            Promesas) para conectarse a API REST externas mediante la librería <strong
+                                class="text-slate-200">Axios</strong>, controlando de manera segura los estados de carga
+                            (*Loading*), éxito y excepciones/errores de red.
+                        </p>
+                    </div>
+                </div>
+            </article>
+
+            <article
+                class="bg-slate-900/40 border border-slate-800 rounded-2xl p-6 hover:border-slate-700/80 transition border-indigo-500/30 shadow-lg shadow-indigo-500/5">
+                <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800/60 pb-3 mb-4">
+                    <div class="flex items-center gap-3">
+                        <span class="bg-indigo-600 text-white font-mono font-bold text-xs px-2.5 py-1 rounded-md">SEM
+                            07</span>
+                        <h2 class="text-lg font-bold text-slate-200">Gestión de Estados Complejos con Hooks y Evaluación
+                            de Logro 01</h2>
+                    </div>
+                    <span
+                        class="text-[11px] bg-emerald-500/10 text-emerald-400 font-mono px-2 py-0.5 rounded border border-emerald-500/20 font-bold">Consolidación</span>
+                </div>
+
+                <p class="text-xs text-slate-400 font-light leading-relaxed mb-4">
+                    Optimización del rendimiento de la aplicación web controlando de forma minuciosa los ciclos de vida,
+                    re-renderizados innecesarios de componentes y la centralización de datos globales.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+                    <div class="bg-slate-950 p-4 rounded-xl border border-slate-800">
+                        <h4 class="font-semibold text-indigo-400 mb-2">Ecosistema de Hooks Estudiado</h4>
+                        <ul class="list-disc list-inside space-y-1.5 text-slate-400 font-light">
+                            <li><code class="text-slate-300">useState</code>: Persistencia de datos locales del
+                                componente.</li>
+                            <li><code class="text-slate-300">useEffect</code>: Control de efectos secundarios y
+                                sincronización con agentes externos.</li>
+                            <li><code class="text-slate-300">useRef</code>: Acceso directo y mutable a elementos del DOM
+                                sin causar re-renderizados.</li>
+                            <li><code class="text-slate-300">useContext</code>: Inyección de estados globales evitando
+                                el acoplamiento (*Prop Drilling*).</li>
+                        </ul>
+                    </div>
+                    <div class="bg-slate-950 p-4 rounded-xl border border-slate-800">
+                        <h4 class="font-semibold text-indigo-400 mb-2">Optimización de Memoria e Hitos</h4>
+                        <p class="text-slate-400 font-light leading-relaxed mb-3">
+                            Uso de funciones de memorización como <code class="text-slate-300">useMemo</code> y <code
+                                class="text-slate-300">useCallback</code> para cachear cálculos computacionales pesados
+                            e instancias de funciones entre renders.
+                        </p>
+                        <div
+                            class="bg-indigo-600/10 border border-indigo-500/20 rounded-lg p-2.5 text-[11px] text-indigo-300">
+                            <strong>🎯 Hito Alcanzado:</strong> Cierre de la primera unidad con la <strong>Evaluación de
+                                Logro 01</strong>, defendiendo con éxito la integración de toda la arquitectura frontend
+                            desarrollada.
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+        </main>
+
+        <footer class="mt-16 pt-6 border-t border-slate-800 text-center text-xs text-slate-500">
+            <p>© 2026 Portafolio de Ingeniería de Sistemas - UNCP. Todos los módulos técnicos completados.</p>
+        </footer>
+    </div>
+
+</body>
+
+</html>

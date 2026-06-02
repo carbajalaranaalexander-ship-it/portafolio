@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semana 01 - Fundamentos Web | Portafolio</title>
+    <link rel="stylesheet" href="../../css/styles.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <a href="../../index.html" class="btn-link" style="margin-bottom: 2rem;">&larr; Volver al Inicio</a>
+
+        <header style="margin-bottom: 3rem;">
+            <p style="color: var(--accent); font-weight: bold; font-family: monospace;">MÓDULO 01 / SEMANA 01</p>
+            <h1 style="font-size: 2.5rem; margin-top: 0.5rem;">Fundamentos de las Tecnologías Web</h1>
+            <p style="color: var(--text-muted); margin-top: 0.5rem;">Evidencias de aprendizaje y conceptos clave de la
+                primera sesión.</p>
+        </header>
+
+        <main style="display: grid; grid-template-columns: 1fr; gap: 2rem;">
+
+            <section class="card">
+                <h2 style="color: var(--accent); margin-bottom: 1rem;">1. Clasificación de Soluciones Web</h2>
+                <p style="margin-bottom: 1rem;">Es fundamental como ingeniero diferenciar el alcance de cada
+                    arquitectura en la red:</p>
+                <ul style="list-style-position: inside; margin-left: 1rem; color: var(--text-muted);">
+                    <li style="margin-bottom: 0.5rem;"><strong style="color: var(--text-main);">Sitio Web:</strong>
+                        Conjunto de páginas estáticas principalmente informativas (ej. landing page institucional).</li>
+                    <li style="margin-bottom: 0.5rem;"><strong style="color: var(--text-main);">Página Web:</strong> Un
+                        único documento electrónico (archivo HTML) alojado en la red.</li>
+                    <li style="margin-bottom: 0.5rem;"><strong style="color: var(--text-main);">Aplicación Web:</strong>
+                        Software interactivo con lógica de negocio compleja y persistencia de datos (ej. un sistema ERP
+                        o banca móvil).</li>
+                    <li style="margin-bottom: 0.5rem;"><strong style="color: var(--text-main);">Sistema Web:</strong>
+                        Ecosistema distribuido completo que integra múltiples aplicaciones, bases de datos y servidores
+                        interactuando entre sí.</li>
+                </ul>
+            </section>
+
+            <section class="card">
+                <h2 style="color: var(--accent); margin-bottom: 1rem;">2. Funcionamiento de la Web (Protocolos)</h2>
+                <p style="color: var(--text-muted); margin-bottom: 1rem;">
+                    El ciclo de vida de una petición web se basa en la interacción de capas de red estandarizadas:
+                </p>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem;">
+                    <div style="background: var(--bg-primary); padding: 1rem; border-radius: 8px;">
+                        <h3 style="font-size: 1rem; margin-bottom: 0.5rem;">DNS (Domain Name System)</h3>
+                        <p style="font-size: 0.875rem; color: var(--text-muted);">Traduce los nombres de dominio
+                            legibles por humanos (ej. uncp.edu.pe) en direcciones IP numéricas.</p>
+                    </div>
+                    <div style="background: var(--bg-primary); padding: 1rem; border-radius: 8px;">
+                        <h3 style="font-size: 1rem; margin-bottom: 0.5rem;">TCP/IP</h3>
+                        <p style="font-size: 0.875rem; color: var(--text-muted);">Garantiza el transporte seguro y
+                            ordenado de los paquetes de datos fragmentados a través de la red.</p>
+                    </div>
+                    <div style="background: var(--bg-primary); padding: 1rem; border-radius: 8px;">
+                        <h3 style="font-size: 1rem; margin-bottom: 0.5rem;">Protocolo HTTP</h3>
+                        <p style="font-size: 0.875rem; color: var(--text-muted);">Protocolo de la capa de aplicación
+                            basado en el modelo cliente-servidor (Petición / Respuesta).</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card" style="border-left: 4px solid var(--accent);">
+                <h2 style="margin-bottom: 0.5rem;">Laboratorio 01A Entregable</h2>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">Práctica de configuración del entorno de
+                    desarrollo, extensiones críticas y mapeo de atajos de teclado en Visual Studio Code.</p>
+                <a href="lab-01a/index.html" class="btn-link">Ir al reporte del Laboratorio 01A &rarr;</a>
+            </section>
+
+        </main>
+    </div>
+
+</body>
+
+</html>

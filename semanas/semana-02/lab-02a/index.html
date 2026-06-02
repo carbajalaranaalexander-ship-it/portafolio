@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorio 02A - Flexbox y Responsivo</title>
+    <link rel="stylesheet" href="../../../css/styles.css">
+    <style>
+        /* CSS Local para la simulación del Laboratorio */
+        .flex-container-demo {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: center;
+            background-color: var(--bg-primary);
+            padding: 1.5rem;
+            border-radius: 8px;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .flex-item-demo {
+            background: linear-gradient(135deg, #4f46e5, #6366f1);
+            color: white;
+            padding: 1.5rem;
+            border-radius: 6px;
+            font-weight: bold;
+            font-family: monospace;
+            text-align: center;
+            min-width: 120px;
+            flex: 1 1 calc(25% - 1rem);
+            /* Fluido y Responsivo nativo */
+        }
+
+        /* Media Query para pantallas pequeñas (Mobile First reverso) */
+        @media (max-width: 600px) {
+            .flex-item-demo {
+                flex: 1 1 100%;
+                /* Las tarjetas se apilan verticalmente en móviles */
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <a href="../index.html" class="btn-link">&larr; Volver a Semana 02</a>
+
+        <header style="margin: 2rem 0;">
+            <h1>Laboratorio 02A: Implementación de Layouts Fluidos con Flexbox</h1>
+            <p style="color: var(--text-muted);">Evidencia práctica del comportamiento adaptativo de elementos web sin
+                el uso de frameworks externos.</p>
+        </header>
+
+        <main>
+            <section class="card" style="margin-bottom: 2rem;">
+                <h2 style="color: var(--accent); margin-bottom: 1rem;">Modelo de Cajas y visualización CSS3</h2>
+                <p style="color: var(--text-muted); line-height: 1.7;">
+                    Durante el desarrollo de esta sesión se analizó cómo el navegador procesa cada elemento mediante el
+                    comportamiento de despliegue:
+                </p>
+                <ul style="list-style-position: inside; color: var(--text-muted); margin-top: 0.5rem; space-y-2;">
+                    <li><code>block</code>: Toma el 100% del ancho disponible y fuerza un salto de línea (ej.
+                        <code>&lt;div&gt;</code>, <code>&lt;p&gt;</code>).</li>
+                    <li><code>inline</code>: Ocupa solo el espacio de su contenido y no respeta márgenes verticales (ej.
+                        <code>&lt;span&gt;</code>, <code>&lt;strong&gt;</code>).</li>
+                    <li><code>inline-block</code>: Se alinea en línea pero conserva propiedades estructurales de ancho y
+                        alto ajustables.</li>
+                </ul>
+            </section>
+
+            <section class="card">
+                <h2 style="color: var(--accent);">Entregable: Demostración de Caja Flexible (Flexbox)</h2>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">
+                    El bloque inferior simula una interfaz de componentes adaptativa. Si redimensionas el navegador o
+                    cambias a vista de smartphone (Inspect -> Responsive), los elementos reajustan sus dimensiones de
+                    forma automática gracias a las propiedades de flexibilidad fluida.
+                </p>
+
+                <div class="flex-container-demo">
+                    <div class="flex-item-demo">Item 01<br><span
+                            style="font-size: 10px; font-weight: normal;">flex-grow: 1</span></div>
+                    <div class="flex-item-demo">Item 02<br><span
+                            style="font-size: 10px; font-weight: normal;">flex-grow: 1</span></div>
+                    <div class="flex-item-demo">Item 03<br><span
+                            style="font-size: 10px; font-weight: normal;">flex-grow: 1</span></div>
+                    <div class="flex-item-demo">Item 04<br><span
+                            style="font-size: 10px; font-weight: normal;">flex-grow: 1</span></div>
+                </div>
+
+                <div style="margin-top: 1.5rem; background: var(--bg-primary); padding: 1rem; border-radius: 6px;">
+                    <p style="font-family: monospace; font-size: 0.85rem; color: #a7f3d0;">
+                        // Regla CSS principal aplicada:<br>
+                        display: flex;<br>
+                        flex-wrap: wrap;<br>
+                        flex: 1 1 calc(25% - 1rem);
+                    </p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+</body>
+
+</html>

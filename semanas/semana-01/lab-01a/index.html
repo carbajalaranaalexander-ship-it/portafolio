@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorio 01A - VSC | Portafolio</title>
+    <link rel="stylesheet" href="../../../css/styles.css">
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1.5rem;
+            background-color: var(--bg-secondary);
+        }
+
+        th,
+        td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        th {
+            background-color: #312e81;
+            /* Indigo oscuro para el header */
+            color: var(--text-main);
+        }
+
+        code {
+            background-color: var(--bg-primary);
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            font-family: monospace;
+            color: #fb7185;
+            /* Color contrastante para atajos */
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <a href="../index.html" class="btn-link">&larr; Volver a Semana 01</a>
+
+        <header style="margin: 2rem 0;">
+            <h1>Laboratorio 01A: Optimización de Entorno en Visual Studio Code</h1>
+            <p style="color: var(--text-muted);">Bitácora de configuración de herramientas y atajos fundamentales para
+                acelerar el flujo de codificación frontend.</p>
+        </header>
+
+        <main>
+            <section class="card" style="margin-bottom: 2rem;">
+                <h2 style="color: var(--accent);">Atajos de Teclado del Desarrollador (Productividad)</h2>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">Mapeo de comandos estándar para sistemas
+                    operativos Linux/Windows utilizados en el día a día:</p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Acción / Comando</th>
+                            <th>Atajo de Teclado</th>
+                            <th>Propósito en el Desarrollo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Buscar archivos rápidamente</td>
+                            <td><code>Ctrl + P</code></td>
+                            <td>Navegación instantánea entre componentes y hojas de estilos sin usar el ratón.</td>
+                        </tr>
+                        <tr>
+                            <td>Abrir la Terminal integrada</td>
+                            <td><code>Ctrl + ~</code> o <code>Ctrl + Shift + ò</code></td>
+                            <td>Ejecución de scripts de empaquetadores (Vite) o comandos de Git de manera local.</td>
+                        </tr>
+                        <tr>
+                            <td>Comentar/Descomentar líneas de código</td>
+                            <td><code>Ctrl + /</code></td>
+                            <td>Documentar funciones o deshabilitar bloques de código durante pruebas en vivo.</td>
+                        </tr>
+                        <tr>
+                            <td>Selección múltiple (Multi-cursor)</td>
+                            <td><code>Alt + Clic izquierdo</code></td>
+                            <td>Edición simultánea de múltiples etiquetas HTML o clases de forma ágil.</td>
+                        </tr>
+                        <tr>
+                            <td>Formatear documento con Prettier</td>
+                            <td><code>Shift + Alt + F</code></td>
+                            <td>Aplicar indentación y reglas estéticas limpias bajo estándares internacionales.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="card">
+                <h2 style="color: var(--accent); margin-bottom: 1rem;">Extensiones Instaladas y Configuradas</h2>
+                <ul style="list-style-position: inside; color: var(--text-muted); line-height: 1.8;">
+                    <li><strong style="color: var(--text-main);">Live Server:</strong> Levanta un servidor de desarrollo
+                        local dinámico con recarga automática (*Hot Reload*) al guardar cambios.</li>
+                    <li><strong style="color: var(--text-main);">Prettier - Code Formatter:</strong> Garantiza
+                        consistencia en la sintaxis de archivos HTML, CSS, JS y JSX.</li>
+                    <li><strong style="color: var(--text-main);">Tailwind CSS IntelliSense:</strong> Proporciona
+                        autocompletado avanzado y previsualización de clases utilitarias de estilos.</li>
+                </ul>
+            </section>
+        </main>
+    </div>
+
+</body>
+
+</html>

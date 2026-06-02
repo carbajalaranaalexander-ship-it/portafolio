@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semana 02 - HTML5, DOM y CSS3 | Portafolio</title>
+    <link rel="stylesheet" href="../../css/styles.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <a href="../../index.html" class="btn-link" style="margin-bottom: 2rem;">&larr; Volver al Inicio</a>
+
+        <header style="margin-bottom: 3rem;">
+            <p style="color: var(--accent); font-weight: bold; font-family: monospace;">MÓDULO 01 / SEMANA 02</p>
+            <h1 style="font-size: 2.5rem; margin-top: 0.5rem;">Estructuras HTML5 Semánticas y el Árbol DOM</h1>
+            <p style="color: var(--text-muted); margin-top: 0.5rem;">Comprensión de la arquitectura del documento en el
+                navegador y fundamentos de estilización.</p>
+        </header>
+
+        <main style="display: grid; grid-template-columns: 1fr; gap: 2rem;">
+
+            <section class="card">
+                <h2 style="color: var(--accent); margin-bottom: 1rem;">1. Open Web Platform y el Árbol DOM</h2>
+                <p style="margin-bottom: 1rem;">
+                    Cuando el navegador descarga un archivo HTML, el motor de renderizado parsea el código secuencial y
+                    lo transforma en una estructura de datos en memoria llamada **DOM (Document Object Model)**.
+                </p>
+                <ul style="list-style-position: inside; margin-left: 1rem; color: var(--text-muted); line-height: 1.8;">
+                    <li><strong>Árbol de Nodos:</strong> Cada etiqueta HTML se convierte en un nodo elemento, los
+                        atributos en nodos atributos y el texto en nodos texto.</li>
+                    <li><strong>Ciclo de Vida de una Página:</strong> Pasa por estados críticos como
+                        <code>DOMContentLoaded</code> (el DOM está construido pero recursos como imágenes no han
+                        cargado) y <code>load</code> (la página está completamente renderizada).</li>
+                    <li><strong>Compatibilidad Cross-Browser:</strong> Estrategia para garantizar que las API de
+                        maquetación se comporten de forma idéntica en motores Blink (Chrome/Edge), Gecko (Firefox) y
+                        WebKit (Safari).</li>
+                </ul>
+            </section>
+
+            <section class="card">
+                <h2 style="color: var(--accent); margin-bottom: 1rem;">2. Optimización en Motores de Búsqueda (SEO)</h2>
+                <p style="color: var(--text-muted); margin-bottom: 1rem;">
+                    Para que un crawler (como Googlebot) indexe un sistema web, la estructura debe ser semántica. No se
+                    deben usar divs genéricos para todo; en su lugar, se implementan etiquetas de la arquitectura de la
+                    información:
+                </p>
+                <div
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; font-size: 0.85rem;">
+                    <div
+                        style="background: var(--bg-primary); padding: 1rem; border-radius: 8px; border-top: 3px solid var(--accent);">
+                        <strong>&lt;header&gt; / &lt;nav&gt;</strong><br><span
+                            style="color:var(--text-muted)">Encabezados y menús principales del sistema.</span>
+                    </div>
+                    <div
+                        style="background: var(--bg-primary); padding: 1rem; border-radius: 8px; border-top: 3px solid var(--accent);">
+                        <strong>&lt;main&gt; / &lt;article&gt;</strong><br><span
+                            style="color:var(--text-muted)">Contenido central y bloques independientes
+                            reutilizables.</span>
+                    </div>
+                    <div
+                        style="background: var(--bg-primary); padding: 1rem; border-radius: 8px; border-top: 3px solid var(--accent);">
+                        <strong>&lt;aside&gt; / &lt;footer&gt;</strong><br><span style="color:var(--text-muted)">Barras
+                            laterales secundarias y pie de página institucional.</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card" style="border-left: 4px solid var(--accent);">
+                <h2 style="margin-bottom: 0.5rem;">Laboratorio 02A Entregable</h2>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">Práctica de maquetación avanzada utilizando el
+                    modelo de cajas CSS3, sistemas Flexbox (*Flexible Box Layout*) y Media Queries para garantizar un
+                    diseño Mobile-First y fluido.</p>
+                <a href="lab-02a/index.html" class="btn-link">Ir al reporte del Laboratorio 02A &rarr;</a>
+            </section>
+
+        </main>
+    </div>
+
+</body>
+
+</html>

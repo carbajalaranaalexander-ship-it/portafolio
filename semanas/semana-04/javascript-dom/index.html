@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semana 04 - Lógica Frontend y DOM | Portafolio</title>
+    <link rel="stylesheet" href="../../../css/styles.css">
+    <style>
+        .interactive-zone {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .counter-box {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            background: var(--bg-primary);
+            padding: 1rem;
+            border-radius: 8px;
+        }
+
+        .btn-js {
+            background-color: var(--accent);
+            color: white;
+            border: none;
+            padding: 0.5rem 1.5rem;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 1rem;
+        }
+
+        .btn-js:hover {
+            background-color: #4f46e5;
+        }
+
+        #counter-value {
+            font-size: 1.5rem;
+            font-weight: bold;
+            font-family: monospace;
+        }
+
+        /* Estilos para el Canvas */
+        canvas {
+            background-color: #0f172a;
+            border: 2px dashed var(--border-color);
+            border-radius: 8px;
+            width: 100%;
+            height: 200px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <a href="../../../index.html" class="btn-link" style="margin-bottom: 2rem;">&larr; Volver al Inicio</a>
+
+        <header style="margin-bottom: 3rem;">
+            <p style="color: var(--accent); font-weight: bold; font-family: monospace;">MÓDULO 01 / SEMANA 04</p>
+            <h1 style="font-size: 2.5rem; margin-top: 0.5rem;">JavaScript Moderno y Manipulación del DOM</h1>
+            <p style="color: var(--text-muted); margin-top: 0.5rem;">Inyección de interactividad, manejo de eventos y
+                renderizado en Canvas.</p>
+        </header>
+
+        <main style="display: grid; grid-template-columns: 1fr; gap: 2rem;">
+
+            <section class="card">
+                <h2 style="color: var(--accent); margin-bottom: 1rem;">1. Conceptos Fundamentales de Programación
+                    Frontend</h2>
+                <p style="color: var(--text-muted); margin-bottom: 1rem;">
+                    JavaScript moderno (ES6+) permite transformar documentos HTML estáticos en entornos de software
+                    dinámicos a través de:
+                </p>
+                <ul style="list-style-position: inside; margin-left: 1rem; color: var(--text-muted); line-height: 1.8;">
+                    <li><strong>Estructuras y Bucles:</strong> Control de flujos de datos mediante condicionales
+                        avanzados e iteradores eficientes.</li>
+                    <li><strong>Funciones Flecha (Arrow Functions):</strong> Sintaxis compacta que preserva
+                        contextualmente el valor del objeto <code>this</code>.</li>
+                    <li><strong>Closures (Cierres):</strong> Mecanismo donde una función recuerda y accede al ámbito de
+                        variables de su función externa, base de la encapsulación de datos.</li>
+                    <li><strong>TypeScript:</strong> Superconjunto que añade tipado estático estricto a JavaScript,
+                        previniendo errores en tiempo de compilación.</li>
+                </ul>
+            </section>
+
+            <section class="card">
+                <h2 style="color: var(--accent);">2. Evidencia Interactiva: Manipulación del DOM</h2>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">
+                    El siguiente componente lee el árbol de nodos, escucha el evento <code>click</code> de los botones y
+                    actualiza dinámicamente el nodo de texto sin recargar la página.
+                </p>
+
+                <div class="interactive-zone">
+                    <div class="counter-box">
+                        <button class="btn-js" id="btn-decrementar">-</button>
+                        <span id="counter-value">0</span>
+                        <button class="btn-js" id="btn-incrementar">+</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2 style="color: var(--accent);">3. Renderizado Gráfico: Canvas API</h2>
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1rem;">
+                    Demostración del control de píxeles interactuando directamente con el contexto de dibujo de HTML5.
+                    Haz clic en el botón para ejecutar un renderizado geométrico computado por código.
+                </p>
+                <canvas id="canvas-demo"></canvas>
+                <button class="btn-js" id="btn-dibujar" style="margin-top: 1rem; width: 100%;">Pintar Geometría
+                    Dinámica</button>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
