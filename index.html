@@ -4,262 +4,818 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ALE.DEV | Portafolio de Ingeniería de Sistemas</title>
-
+    <title>ALE.DEV | Roadmap de Ingeniería de Sistemas — UNCP 2026</title>
+    <meta name="description"
+        content="Portafolio académico de Alexander Carbajal — Roadmap completo del curso de Desarrollo Web: Frontend, Backend, DevOps y Proyecto Integrador. UNCP 2026.">
     <link rel="stylesheet" href="./css/styles.css">
-
-    <script src="https://cdn.tailwindcss.com"></script>
 </head>
 
-<body class="bg-[#0f172a] text-slate-100 font-sans min-h-screen selection:bg-indigo-500 selection:text-white">
+<body>
+    <!-- Background Glows -->
+    <div class="bg-glow bg-glow--indigo"></div>
+    <div class="bg-glow bg-glow--cyan"></div>
+    <div class="bg-glow bg-glow--emerald"></div>
 
-    <nav class="border-b border-slate-800 bg-slate-950/80 backdrop-blur sticky top-0 z-50 px-6 py-4">
-        <div class="max-w-6xl mx-auto flex justify-between items-center">
-            <div class="flex items-center gap-3">
-                <div
-                    class="h-8 w-8 rounded-lg bg-gradient-to-tr from-indigo-600 to-cyan-500 flex items-center justify-center font-black text-white shadow-lg">
-                    A</div>
-                <span class="font-mono font-bold tracking-wider text-sm">ALE.DEV</span>
+    <!-- ══════════ NAVBAR ══════════ -->
+    <nav class="navbar">
+        <div class="navbar__inner">
+            <div class="navbar__brand">
+                <div class="navbar__logo">A</div>
+                <span class="navbar__name">ALE.DEV</span>
             </div>
-            <div class="flex items-center gap-4 text-xs font-mono text-slate-400">
-                <span>Estudiante: Alexander Carbajal</span>
-                <span class="h-4 w-[1px] bg-slate-800"></span>
-                <span class="text-indigo-400">UNCP 2026</span>
+            <div class="navbar__meta">
+                <span>Alexander Carbajal</span>
+                <span class="navbar__divider"></span>
+                <span class="navbar__highlight">UNCP 2026</span>
             </div>
         </div>
     </nav>
 
-    <header class="max-w-6xl mx-auto px-4 pt-12 pb-6">
-        <div
-            class="bg-gradient-to-b from-slate-900 to-slate-950 border border-slate-800 rounded-3xl p-6 md:p-10 shadow-2xl flex flex-col md:flex-row items-center gap-8">
-
-            <div class="relative shrink-0">
-                <div
-                    class="absolute inset-0 bg-gradient-to-tr from-indigo-500 to-cyan-400 rounded-full blur-md opacity-40 animate-pulse">
+    <!-- ══════════ HERO ══════════ -->
+    <header class="hero">
+        <div class="hero__card fade-in">
+            <div class="hero__avatar-wrap">
+                <div class="hero__avatar-glow"></div>
+                <div class="hero__avatar-ring">
+                    <img class="hero__avatar" src="./img/RNR 2024.JPG" alt="Alexander Carbajal — Estudiante de Ingeniería de Sistemas">
                 </div>
-                <div
-                    class="relative p-1 bg-gradient-to-tr from-indigo-600 via-slate-900 to-cyan-400 rounded-full shadow-2xl">
-                    <img class="h-36 w-36 md:h-44 md:w-44 rounded-full object-cover bg-slate-800 border-2 border-slate-950"
-                        src="/img/RNR 2024.JPG" alt="Imagen de mi Laptop">
-                </div>
-                <span
-                    class="absolute bottom-2 right-2 h-4 w-4 rounded-full bg-emerald-500 ring-4 ring-slate-950 animate-bounce"></span>
+                <span class="hero__status"></span>
             </div>
-
-            <div class="flex-1 text-center md:text-left">
-                <span
-                    class="text-xs font-mono font-bold text-indigo-400 uppercase tracking-widest bg-indigo-500/10 px-3 py-1 rounded-full border border-indigo-500/20">
-                    Ingenieria de Sistemas
-                </span>
-                <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight text-white mt-3">
-                    Alexander Carbajal 
-                </h1>
-                <p class="text-indigo-300 font-mono text-xs md:text-sm mt-1 font-medium">
-                    Universidad Nacional del Centro del Perú
-                </p>
-
-                <p class="text-slate-400 text-xs md:text-sm mt-4 max-w-2xl font-light leading-relaxed">
+            <div class="hero__info">
+                <span class="hero__badge">Ingeniería de Sistemas</span>
+                <h1 class="hero__title">Alexander Carbajal</h1>
+                <p class="hero__university">Universidad Nacional del Centro del Perú</p>
+                <p class="hero__description">
                     Apasionado por el desarrollo de software, la arquitectura de microservicios y la creación de
                     experiencias de usuario interactivas de alto impacto. Enfocado en el dominio del ecosistema frontend
                     moderno, metodologías ágiles y estándares limpios de ingeniería web.
                 </p>
-
-                <div class="mt-6 flex flex-wrap justify-center md:justify-start gap-2 text-[10px] font-mono font-bold">
-                    <span
-                        class="bg-slate-900 text-slate-300 px-2.5 py-1 rounded-md border border-slate-800 flex items-center gap-1">🐍
-                        Python</span>
-                    <span
-                        class="bg-slate-900 text-indigo-400 px-2.5 py-1 rounded-md border border-slate-800 flex items-center gap-1">🔷
-                        Tailwind</span>
-                    <span
-                        class="bg-slate-900 text-orange-400 px-2.5 py-1 rounded-md border border-slate-800 flex items-center gap-1">🐘
-                        PHP / Laravel</span>
-                    <span
-                        class="bg-slate-900 text-cyan-400 px-2.5 py-1 rounded-md border border-slate-800 flex items-center gap-1">⚛️
-                        React / JSX</span>
-                    <span
-                        class="bg-slate-900 text-emerald-400 px-2.5 py-1 rounded-md border border-slate-800 flex items-center gap-1">🗄️
-                        SQL</span>
+                <div class="hero__tags">
+                    <span class="hero__tag" style="color:#818cf8">⚛️ React</span>
+                    <span class="hero__tag" style="color:#22d3ee">🔷 Tailwind</span>
+                    <span class="hero__tag" style="color:#fbbf24">⚡ JavaScript</span>
+                    <span class="hero__tag" style="color:#34d399">🐍 Python</span>
+                    <span class="hero__tag" style="color:#fb923c">🐘 PHP</span>
+                    <span class="hero__tag" style="color:#a78bfa">🐳 Docker</span>
+                    <span class="hero__tag" style="color:#6ee7b7">🌿 Django</span>
                 </div>
             </div>
         </div>
     </header>
 
-    <section class="max-w-6xl mx-auto px-4 mb-6">
-        <div class="bg-slate-950 border border-slate-800 rounded-2xl p-5 shadow-xl">
-            <div
-                class="flex flex-col sm:flex-row sm:items-center sm:justify-between border-b border-slate-800/60 pb-3 mb-4 gap-2">
-                <div class="flex items-center gap-2">
-                    <span class="flex h-2 w-2 relative">
-                        <span
-                            class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                        <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
-                    </span>
-                    <h3 class="text-xs font-bold tracking-wider font-mono text-slate-300">ENTORNO DE DESARROLLO LOCAL
-                        (DEV-SERVER)</h3>
-                </div>
-                <div
-                    class="text-[10px] font-mono text-slate-500 bg-slate-900 px-2.5 py-0.5 rounded border border-slate-800">
-                    Host: <span class="text-indigo-400">localhost:3000</span>
+    <!-- ══════════ PROGRESS STRIP ══════════ -->
+    <section class="progress-strip fade-in">
+        <div class="progress-strip__inner">
+            <div class="progress-strip__label">
+                <span class="progress-strip__dot"></span>
+                PROGRESO DEL CURSO
+            </div>
+            <div class="progress-strip__bar-wrap">
+                <div class="progress-strip__bar">
+                    <div class="progress-strip__fill"></div>
                 </div>
             </div>
+            <span class="progress-strip__percent">0%</span>
+        </div>
+    </section>
 
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-3 text-center">
-                <div class="p-2.5 bg-slate-900/40 border border-slate-800/60 rounded-xl">
-                    <p class="text-[9px] uppercase tracking-wider font-mono text-slate-500">Protocolo Base</p>
-                    <p class="text-xs font-bold text-slate-300 mt-0.5 font-mono">HTTP / 1.1</p>
+    <!-- ═══════════════════════════════════════════════════════
+         FASE 1 — FRONTEND  (Semanas 01–07)
+         ═══════════════════════════════════════════════════════ -->
+    <div class="phase-header fade-in">
+        <span class="phase-header__line"></span>
+        <span class="phase-header__badge phase-header__badge--frontend">Fase 01</span>
+        <h2 class="phase-header__title">Fundamentos y Desarrollo Frontend</h2>
+        <span class="phase-header__line"></span>
+    </div>
+
+    <section class="timeline">
+        <div class="timeline__track"></div>
+
+        <!-- ── SEMANA 01 ── -->
+        <article class="week week--frontend fade-in">
+            <div class="week__dot"><span class="week__dot-inner"></span></div>
+            <div class="week__card">
+                <div class="week__header">
+                    <div class="week__header-left">
+                        <span class="week__number">SEM 01</span>
+                        <h3 class="week__title">Fundamentos Web, Arquitectura y Herramientas de Desarrollo</h3>
+                    </div>
+                    <span class="week__toggle">▼</span>
                 </div>
-                <div class="p-2.5 bg-slate-900/40 border border-slate-800/60 rounded-xl">
-                    <p class="text-[9px] uppercase tracking-wider font-mono text-slate-500">Motor de Renderizado</p>
-                    <p class="text-xs font-bold text-slate-300 mt-0.5 font-mono">Blink (V8)</p>
+                <div class="week__body">
+                    <div class="week__body-inner">
+                        <div class="week__section">
+                            <h4 class="week__section-title">📚 Contenidos Académicos</h4>
+                            <ul class="week__list">
+                                <li>Soluciones web: Sistema, aplicación, sitio y página web.</li>
+                                <li>Tecnologías base, lenguajes y funcionamiento del protocolo HTTP, TCP/IP y DNS.</li>
+                                <li>Roles de desarrollo: Frontend, Backend y Full Stack.</li>
+                                <li>Entorno de desarrollo: Visual Studio Code, extensiones y atajos.</li>
+                                <li>Laboratorio 01A: Configuración y uso eficiente de VSC.</li>
+                            </ul>
+                        </div>
+                        <div class="week__section">
+                            <h4 class="week__section-title">🎯 Propósito Pedagógico</h4>
+                            <ul class="week__purpose-list">
+                                <li>Comprender la infraestructura sobre la cual se ejecutan las aplicaciones web modernas.</li>
+                                <li>Diferenciar las responsabilidades del cliente y del servidor.</li>
+                                <li>Dominar el entorno de desarrollo básico para maximizar la productividad.</li>
+                            </ul>
+                        </div>
+                        <div class="week__reflection">
+                            <h4 class="week__reflection-title">💭 Zona de Reflexión</h4>
+                            <div class="week__reflection-item">
+                                <p class="week__reflection-q">¿Qué aprendí?</p>
+                                <p class="week__reflection-a">Comprendí la diferencia conceptual entre sitio y aplicación web, y cómo los protocolos TCP/IP y DNS permiten la localización y transmisión de datos en la web.</p>
+                            </div>
+                            <div class="week__reflection-item">
+                                <p class="week__reflection-q">¿Qué dificultades enfrenté y cómo las superé?</p>
+                                <p class="week__reflection-a">La memorización de atajos clave en VS Code; lo superé configurando snippets personalizados y practicando navegación mediante teclado.</p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-                <div class="p-2.5 bg-slate-900/40 border border-slate-800/60 rounded-xl">
-                    <p class="text-[9px] uppercase tracking-wider font-mono text-slate-500">Entorno IDE</p>
-                    <p class="text-xs font-bold text-indigo-400 mt-0.5 font-mono">VS Code v1.x</p>
+            </div>
+        </article>
+
+        <!-- ── SEMANA 02 ── -->
+        <article class="week week--frontend fade-in">
+            <div class="week__dot"><span class="week__dot-inner"></span></div>
+            <div class="week__card">
+                <div class="week__header">
+                    <div class="week__header-left">
+                        <span class="week__number">SEM 02</span>
+                        <h3 class="week__title">Estructura Semántica con HTML5, Árbol DOM y Estilizado con CSS3</h3>
+                    </div>
+                    <span class="week__toggle">▼</span>
                 </div>
-                <div class="p-2.5 bg-slate-900/40 border border-slate-800/60 rounded-xl">
-                    <p class="text-[9px] uppercase tracking-wider font-mono text-slate-500">Estatus Git</p>
-                    <p class="text-xs font-bold text-emerald-400 mt-0.5 font-mono">main (ready)</p>
+                <div class="week__body">
+                    <div class="week__body-inner">
+                        <div class="week__section">
+                            <h4 class="week__section-title">📚 Contenidos Académicos</h4>
+                            <ul class="week__list">
+                                <li>Estándar Open Web Platform, estructura HTML/XML y etiquetas HTML5.</li>
+                                <li>Árbol DOM: Nodos, renderizado y ciclo de vida de una página web.</li>
+                                <li>SEO técnico y compatibilidad entre navegadores.</li>
+                                <li>CSS3: Sintaxis, modelo de caja (block/inline), Flexbox, Grid y Position.</li>
+                            </ul>
+                        </div>
+                        <div class="week__section">
+                            <h4 class="week__section-title">🎯 Propósito Pedagógico</h4>
+                            <ul class="week__purpose-list">
+                                <li>Maquetar interfaces accesibles y semánticas orientadas a SEO.</li>
+                                <li>Comprender el flujo de renderizado del navegador para optimizar rendimiento.</li>
+                                <li>Construir layouts complejos y responsivos mediante Flexbox y CSS Grid.</li>
+                            </ul>
+                        </div>
+                        <div class="week__reflection">
+                            <h4 class="week__reflection-title">💭 Zona de Reflexión</h4>
+                            <div class="week__reflection-item">
+                                <p class="week__reflection-q">¿Qué aprendí?</p>
+                                <p class="week__reflection-a">A estructurar contenido semántico para SEO y a dominar los layouts bidimensionales con CSS Grid frente a los unidimensionales de Flexbox.</p>
+                            </div>
+                            <div class="week__reflection-item">
+                                <p class="week__reflection-q">¿Qué dificultades enfrenté y cómo las superé?</p>
+                                <p class="week__reflection-a">Entender el comportamiento de alineación en Flexbox y Grid; lo superé diagramando visualmente las propiedades de los ejes principal y secundario.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <!-- ── SEMANA 03 ── -->
+        <article class="week week--frontend fade-in">
+            <div class="week__dot"><span class="week__dot-inner"></span></div>
+            <div class="week__card">
+                <div class="week__header">
+                    <div class="week__header-left">
+                        <span class="week__number">SEM 03</span>
+                        <h3 class="week__title">Librerías y Frameworks CSS: Bootstrap y Tailwind CSS</h3>
+                    </div>
+                    <span class="week__toggle">▼</span>
+                </div>
+                <div class="week__body">
+                    <div class="week__body-inner">
+                        <div class="week__section">
+                            <h4 class="week__section-title">📚 Contenidos Académicos</h4>
+                            <ul class="week__list">
+                                <li>Desarrollo Front-End con Bootstrap (Grid system y componentes).</li>
+                                <li>Tailwind CSS: Utility-first CSS, tipografía, layouts y clases de Flexbox.</li>
+                                <li>Componentes Application UI: Avatars, Badges, Dropdowns, Navigation, Forms.</li>
+                                <li>Práctica Calificada 03: Desarrollo de un sitio web maquetado con CSS.</li>
+                            </ul>
+                        </div>
+                        <div class="week__section">
+                            <h4 class="week__section-title">🎯 Propósito Pedagógico</h4>
+                            <ul class="week__purpose-list">
+                                <li>Acelerar el proceso de diseño y maquetación manteniendo consistencia visual.</li>
+                                <li>Evaluar las diferencias entre el enfoque por componentes (Bootstrap) y Utility-First (Tailwind).</li>
+                            </ul>
+                        </div>
+                        <div class="week__reflection">
+                            <h4 class="week__reflection-title">💭 Zona de Reflexión</h4>
+                            <div class="week__reflection-item">
+                                <p class="week__reflection-q">¿Qué aprendí?</p>
+                                <p class="week__reflection-a">La flexibilidad que aporta el enfoque Utility-First de Tailwind CSS frente a los estilos predeterminados de Bootstrap para interfaces personalizadas.</p>
+                            </div>
+                            <div class="week__reflection-item">
+                                <p class="week__reflection-q">¿Qué dificultades enfrenté y cómo las superé?</p>
+                                <p class="week__reflection-a">La acumulación excesiva de clases en la etiqueta HTML en Tailwind; lo solucioné mediante abstracción y componentes reutilizables.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <!-- ── SEMANA 04 ── -->
+        <article class="week week--frontend fade-in">
+            <div class="week__dot"><span class="week__dot-inner"></span></div>
+            <div class="week__card">
+                <div class="week__header">
+                    <div class="week__header-left">
+                        <span class="week__number">SEM 04</span>
+                        <h3 class="week__title">Lógica de Programación Frontend con JavaScript y TypeScript</h3>
+                    </div>
+                    <span class="week__toggle">▼</span>
+                </div>
+                <div class="week__body">
+                    <div class="week__body-inner">
+                        <div class="week__section">
+                            <h4 class="week__section-title">📚 Contenidos Académicos</h4>
+                            <ul class="week__list">
+                                <li>Motores JS, tipos de datos, estructuras de control y funciones (flecha, closures).</li>
+                                <li>Manipulación del DOM mediante JavaScript.</li>
+                                <li>Gráficos interactivos y animaciones utilizando la API Canvas.</li>
+                                <li>Laboratorio 04: Desarrollo de una animación interactiva con JS y Canvas.</li>
+                            </ul>
+                        </div>
+                        <div class="week__section">
+                            <h4 class="week__section-title">🎯 Propósito Pedagógico</h4>
+                            <ul class="week__purpose-list">
+                                <li>Dotar de dinamismo e interactividad a las interfaces web fijas.</li>
+                                <li>Masterizar la manipulación imperativa del DOM y el dibujado mediante vectores/píxeles.</li>
+                            </ul>
+                        </div>
+                        <div class="week__reflection">
+                            <h4 class="week__reflection-title">💭 Zona de Reflexión</h4>
+                            <div class="week__reflection-item">
+                                <p class="week__reflection-q">¿Qué aprendí?</p>
+                                <p class="week__reflection-a">El manejo de eventos, el contexto léxico mediante closures y el renderizado continuo con requestAnimationFrame en HTML5 Canvas.</p>
+                            </div>
+                            <div class="week__reflection-item">
+                                <p class="week__reflection-q">¿Qué dificultades enfrenté y cómo las superé?</p>
+                                <p class="week__reflection-a">El cálculo numérico de coordenadas dentro de Canvas; lo resolví estructurando un bucle de animación limpio con física básica.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <!-- ── SEMANA 05 ── -->
+        <article class="week week--frontend fade-in">
+            <div class="week__dot"><span class="week__dot-inner"></span></div>
+            <div class="week__card">
+                <div class="week__header">
+                    <div class="week__header-left">
+                        <span class="week__number">SEM 05</span>
+                        <h3 class="week__title">Frameworks JavaScript Modernos y Arquitectura de Componentes</h3>
+                    </div>
+                    <span class="week__toggle">▼</span>
+                </div>
+                <div class="week__body">
+                    <div class="week__body-inner">
+                        <div class="week__section">
+                            <h4 class="week__section-title">📚 Contenidos Académicos</h4>
+                            <ul class="week__list">
+                                <li>Client Side Rendering (CSR) vs Server Side Rendering (SSR).</li>
+                                <li>Gestión de dependencias y empaquetadores de proyectos (Vite/npm).</li>
+                                <li>Desarrollo basado en componentes: JSX, Props y Children.</li>
+                                <li>Estrategias de estilizado: Inline, CSS Modules, Styled Components.</li>
+                                <li>Laboratorio 05A: Paso de datos con props y renderizado de children.</li>
+                            </ul>
+                        </div>
+                        <div class="week__section">
+                            <h4 class="week__section-title">🎯 Propósito Pedagógico</h4>
+                            <ul class="week__purpose-list">
+                                <li>Adoptar el paradigma declarativo de construcción de interfaces reusables.</li>
+                                <li>Gestionar la unidireccionalidad del flujo de datos entre componentes padre e hijo.</li>
+                            </ul>
+                        </div>
+                        <div class="week__reflection">
+                            <h4 class="week__reflection-title">💭 Zona de Reflexión</h4>
+                            <div class="week__reflection-item">
+                                <p class="week__reflection-q">¿Qué aprendí?</p>
+                                <p class="week__reflection-a">La importancia de la reusabilidad mediante composición con JSX, Props y Children para desacoplar componentes visuales de la lógica.</p>
+                            </div>
+                            <div class="week__reflection-item">
+                                <p class="week__reflection-q">¿Qué dificultades enfrenté y cómo las superé?</p>
+                                <p class="week__reflection-a">La inmutabilidad de las props; aprendí a manejar callbacks cuando se requiere comunicar datos hacia componentes superiores.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <!-- ── SEMANA 06 ── -->
+        <article class="week week--frontend fade-in">
+            <div class="week__dot"><span class="week__dot-inner"></span></div>
+            <div class="week__card">
+                <div class="week__header">
+                    <div class="week__header-left">
+                        <span class="week__number">SEM 06</span>
+                        <h3 class="week__title">Estado, Eventos, Enrutamiento y Consumo de APIs Asíncronas</h3>
+                    </div>
+                    <span class="week__toggle">▼</span>
+                </div>
+                <div class="week__body">
+                    <div class="week__body-inner">
+                        <div class="week__section">
+                            <h4 class="week__section-title">📚 Contenidos Académicos</h4>
+                            <ul class="week__list">
+                                <li>Manejo de eventos, renderizado condicional e iterativo (map/filter).</li>
+                                <li>Manejo de formularios y Routing en el cliente.</li>
+                                <li>Consumo de APIs RESTful: Promesas, Async/Await y Axios.</li>
+                                <li>Laboratorio 06A: Aplicación interactiva consumiendo API remota.</li>
+                            </ul>
+                        </div>
+                        <div class="week__section">
+                            <h4 class="week__section-title">🎯 Propósito Pedagógico</h4>
+                            <ul class="week__purpose-list">
+                                <li>Integrar la capa de interfaz frontend con fuentes de datos externas asíncronas.</li>
+                                <li>Garantizar una experiencia de usuario fluida gestionando estados de carga y errores.</li>
+                            </ul>
+                        </div>
+                        <div class="week__reflection">
+                            <h4 class="week__reflection-title">💭 Zona de Reflexión</h4>
+                            <div class="week__reflection-item">
+                                <p class="week__reflection-q">¿Qué aprendí?</p>
+                                <p class="week__reflection-a">A gestionar la asincronía con Async/Await y Axios, junto con el renderizado condicional de componentes según el estado de la petición.</p>
+                            </div>
+                            <div class="week__reflection-item">
+                                <p class="week__reflection-q">¿Qué dificultades enfrenté y cómo las superé?</p>
+                                <p class="week__reflection-a">Controlar los errores HTTP impredecibles; implementé bloques try/catch y estados de retroalimentación en la UI.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <!-- ── SEMANA 07 ── -->
+        <article class="week week--frontend fade-in">
+            <div class="week__dot"><span class="week__dot-inner"></span></div>
+            <div class="week__card">
+                <div class="week__header">
+                    <div class="week__header-left">
+                        <span class="week__number">SEM 07</span>
+                        <h3 class="week__title">Gestión Avanzada del Estado: Hooks Nativos y Personalizados</h3>
+                    </div>
+                    <span class="week__toggle">▼</span>
+                </div>
+                <div class="week__body">
+                    <div class="week__body-inner">
+                        <div class="week__section">
+                            <h4 class="week__section-title">📚 Contenidos Académicos</h4>
+                            <ul class="week__list">
+                                <li>Hooks fundamentales: useState, useEffect, useContext, useRef.</li>
+                                <li>Hooks avanzados: useReducer, useCallback, useMemo.</li>
+                                <li>Diseño y construcción de Hooks Personalizados (Custom Hooks).</li>
+                                <li>Evaluación de Logro 01 & Laboratorio 06: Implementación de Hooks.</li>
+                            </ul>
+                        </div>
+                        <div class="week__section">
+                            <h4 class="week__section-title">🎯 Propósito Pedagógico</h4>
+                            <ul class="week__purpose-list">
+                                <li>Optimizar el rendimiento mediante memorización y control preciso de renderizados.</li>
+                                <li>Extraer lógica de negocio reutilizable fuera de los componentes visuales.</li>
+                            </ul>
+                        </div>
+                        <div class="week__reflection">
+                            <h4 class="week__reflection-title">💭 Zona de Reflexión</h4>
+                            <div class="week__reflection-item">
+                                <p class="week__reflection-q">¿Qué aprendí?</p>
+                                <p class="week__reflection-a">A abstraer lógica recurrente mediante Custom Hooks y evitar re-renders innecesarios con useMemo y useCallback.</p>
+                            </div>
+                            <div class="week__reflection-item">
+                                <p class="week__reflection-q">¿Qué dificultades enfrenté y cómo las superé?</p>
+                                <p class="week__reflection-a">Entender el ciclo de dependencias en useEffect; lo superé analizando minuciosamente la referencia de variables en memoria.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <!-- ── MILESTONE: Evaluación de Logro 01 ── -->
+        <div class="milestone milestone--logro1 fade-in">
+            <div class="milestone__dot">🏆</div>
+            <div class="milestone__card">
+                <div>
+                    <p class="milestone__text">Evaluación de Logro 01 — Frontend Completado</p>
+                    <p class="milestone__sub">Cierre de la primera unidad: Integración de toda la arquitectura frontend desarrollada.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <main class="max-w-6xl w-full mx-auto px-4 pb-16">
-        <h2 class="text-xs font-mono font-bold tracking-widest text-slate-500 mb-4 uppercase">
-            Módulos y Evidencias del Portafolio
-        </h2>
+    <!-- ═══════════════════════════════════════════════════════
+         FASE 2 — BACKEND  (Semanas 09–13)
+         ═══════════════════════════════════════════════════════ -->
+    <div class="phase-header fade-in">
+        <span class="phase-header__line"></span>
+        <span class="phase-header__badge phase-header__badge--backend">Fase 02</span>
+        <h2 class="phase-header__title">Desarrollo Backend y APIs</h2>
+        <span class="phase-header__line"></span>
+    </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
-            <a href="./semanas/semana-01/index.html"
-                class="group bg-slate-950 hover:bg-slate-900 border border-slate-800 hover:border-slate-700 p-5 rounded-2xl transition shadow-lg flex flex-col justify-between">
-                <div>
-                    <span class="text-[10px] font-mono text-indigo-400 font-bold">MÓDULO 01</span>
-                    <h3 class="text-sm font-bold text-slate-200 mt-1 group-hover:text-indigo-400 transition">Semana 01
-                    </h3>
-                    <p class="text-[11px] text-slate-500 mt-2 font-light leading-relaxed">Fundamentos web, protocolos de
-                        red e introducción al entorno VS Code.</p>
-                </div>
-                <span
-                    class="text-xs text-indigo-400 font-mono mt-4 inline-block group-hover:translate-x-1 transition-transform">&rarr;
-                    Explorar</span>
-            </a>
+    <section class="timeline">
+        <div class="timeline__track"></div>
 
-            <a href="./semanas/semana-02/index.html"
-                class="group bg-slate-950 hover:bg-slate-900 border border-slate-800 hover:border-slate-700 p-5 rounded-2xl transition shadow-lg flex flex-col justify-between">
-                <div>
-                    <span class="text-[10px] font-mono text-indigo-400 font-bold">MÓDULO 02</span>
-                    <h3 class="text-sm font-bold text-slate-200 mt-1 group-hover:text-indigo-400 transition">Semana 02
-                    </h3>
-                    <p class="text-[11px] text-slate-500 mt-2 font-light leading-relaxed">Marcado semántico HTML5,
-                        árboles de nodos DOM y maquetación con Flexbox.</p>
-                </div>
-                <span
-                    class="text-xs text-indigo-400 font-mono mt-4 inline-block group-hover:translate-x-1 transition-transform">&rarr;
-                    Explorar</span>
-            </a>
-
-            <a href="./semanas/semana-03/index.html"
-                class="group bg-slate-950 hover:bg-slate-900 border border-slate-800 hover:border-slate-700 p-5 rounded-2xl transition shadow-lg flex flex-col justify-between">
-                <div>
-                    <span class="text-[10px] font-mono text-indigo-400 font-bold">MÓDULO 03</span>
-                    <h3 class="text-sm font-bold text-slate-200 mt-1 group-hover:text-indigo-400 transition">Semana 03
-                    </h3>
-                    <p class="text-[11px] text-slate-500 mt-2 font-light leading-relaxed">Bootstrap frameworks y diseño
-                        avanzado de UI Shells con clases de Tailwind.</p>
-                </div>
-                <span
-                    class="text-xs text-indigo-400 font-mono mt-4 inline-block group-hover:translate-x-1 transition-transform">&rarr;
-                    Explorar</span>
-            </a>
-
-            <a href="./semanas/semana-04/javascript-dom/index.html"
-                class="group bg-slate-950 hover:bg-slate-900 border border-slate-800 hover:border-slate-700 p-5 rounded-2xl transition shadow-lg flex flex-col justify-between">
-                <div>
-                    <span class="text-[10px] font-mono text-indigo-400 font-bold">MÓDULO 04</span>
-                    <h3 class="text-sm font-bold text-slate-200 mt-1 group-hover:text-indigo-400 transition">Semana 04
-                    </h3>
-                    <p class="text-[11px] text-slate-500 mt-2 font-light leading-relaxed">Interactividad ES6+, eventos
-                        dinámicos de escucha y HTML5 Canvas API.</p>
-                </div>
-                <span
-                    class="text-xs text-indigo-400 font-mono mt-4 inline-block group-hover:translate-x-1 transition-transform">&rarr;
-                    Explorar</span>
-            </a>
-        </div>
-
-        <div class="mt-4">
-            <a href="./semanas/semana-05-07/index.html"
-                class="group block bg-gradient-to-r from-slate-950 to-indigo-950/40 hover:to-indigo-900/30 border border-slate-800 hover:border-indigo-500/30 p-6 rounded-2xl transition shadow-xl">
-                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                    <div>
-                        <span
-                            class="text-[10px] font-mono text-emerald-400 font-bold bg-emerald-500/10 px-2 py-0.5 rounded border border-emerald-500/20">UNIDAD
-                            CONSOLIDADA</span>
-                        <h3 class="text-base font-bold text-slate-200 mt-1.5 group-hover:text-indigo-300 transition">
-                            Semanas 05, 06 y 07 — Frameworks SPA Avanzados</h3>
-                        <p class="text-xs text-slate-400 mt-1.5 font-light max-w-3xl leading-relaxed">
-                            Análisis de JSX, comunicación de datos unidireccional vía Props/Children, consumo asíncrono
-                            de API REST con Axios y persistencia de estado global mediante Hooks Reactivos.
-                        </p>
+        <!-- ── SEMANA 09 ── -->
+        <article class="week week--backend fade-in">
+            <div class="week__dot"><span class="week__dot-inner"></span></div>
+            <div class="week__card">
+                <div class="week__header">
+                    <div class="week__header-left">
+                        <span class="week__number">SEM 09</span>
+                        <h3 class="week__title">Fundamentos Backend, Servidores Web e Introducción a PHP y JSP</h3>
                     </div>
-                    <span
-                        class="text-xs font-bold text-white bg-indigo-600 group-hover:bg-indigo-500 px-5 py-2.5 rounded-xl transition shadow-lg shadow-indigo-600/20 self-start sm:self-auto font-mono">
-                        Ver Evaluación Logro 01 &rarr;
-                    </span>
+                    <span class="week__toggle">▼</span>
                 </div>
-            </a>
-        </div>
-    </main>
-
-</body>
-
-<!-- SECCIÓN DE CONTACTO Y REDES SOCIALES -->
-    <footer class="max-w-6xl mx-auto px-4 pb-12 mt-12 border-t border-slate-800 pt-8">
-        <div class="bg-slate-950 border border-slate-800 rounded-2xl p-6 md:p-8 shadow-xl flex flex-col md:flex-row items-center justify-between gap-6">
-            
-            <!-- Texto de llamada a la acción -->
-            <div class="text-center md:text-left">
-                <h3 class="text-base font-bold text-slate-200 font-mono tracking-wide">¿CONECTAMOS?</h3>
-                <p class="text-xs text-slate-400 mt-1 max-w-md font-light">
-                    Disponible para proyectos de software, desarrollo frontend y colaboraciones académicas en la UNCP.
-                </p>
+                <div class="week__body">
+                    <div class="week__body-inner">
+                        <div class="week__section">
+                            <h4 class="week__section-title">📚 Contenidos Académicos</h4>
+                            <ul class="week__list">
+                                <li>Arquitectura Backend: Servidores web, Server Side Rendering.</li>
+                                <li>Introducción al procesamiento del lado del servidor.</li>
+                                <li>Desarrollo de scripts y procesamiento con PHP y JSP (Java Server Pages).</li>
+                                <li>Laboratorio 09: Despliegue de aplicaciones backend en PHP y JSP.</li>
+                            </ul>
+                        </div>
+                        <div class="week__section">
+                            <h4 class="week__section-title">🎯 Propósito Pedagógico</h4>
+                            <ul class="week__purpose-list">
+                                <li>Comprender la diferencia entre el código ejecutado en el navegador y en el servidor.</li>
+                                <li>Analizar los modelos clásicos de renderizado dinamizado en servidor.</li>
+                            </ul>
+                        </div>
+                        <div class="week__reflection">
+                            <h4 class="week__reflection-title">💭 Zona de Reflexión</h4>
+                            <div class="week__reflection-item">
+                                <p class="week__reflection-q">¿Qué aprendí?</p>
+                                <p class="week__reflection-a">Cómo se procesa la lógica de negocios y las peticiones en el servidor para generar HTML dinámico antes de enviarlo al cliente.</p>
+                            </div>
+                            <div class="week__reflection-item">
+                                <p class="week__reflection-q">¿Qué dificultades enfrenté y cómo las superé?</p>
+                                <p class="week__reflection-a">La configuración de los entornos de ejecución Apache y Tomcat; lo superé revisando las variables de entorno del sistema.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
+        </article>
 
-            <!-- Botones de Redes Sociales Interactivos -->
-            <div class="flex flex-wrap justify-center gap-3 font-mono text-xs font-bold">
-                
-                <!-- WhatsApp (Reemplaza las 'X' por tu número de celular, ejem: 51999888777) -->
-                <a href="https://wa.me/51915944157?text=Hola%20Ale,%20vi%20tu%20portafolio%20frontend!" 
-                   target="_blank" 
-                   rel="noopener noreferrer"
-                   class="bg-emerald-600/10 hover:bg-emerald-600 border border-emerald-500/20 text-emerald-400 hover:text-white px-4 py-2.5 rounded-xl transition flex items-center gap-2 shadow-lg shadow-emerald-600/5">
-                    <span>💬</span> WhatsApp
-                </a>
+        <!-- ── SEMANA 10 ── -->
+        <article class="week week--backend fade-in">
+            <div class="week__dot"><span class="week__dot-inner"></span></div>
+            <div class="week__card">
+                <div class="week__header">
+                    <div class="week__header-left">
+                        <span class="week__number">SEM 10</span>
+                        <h3 class="week__title">Programación Orientada a Objetos y Estructuras Avanzadas en Python</h3>
+                    </div>
+                    <span class="week__toggle">▼</span>
+                </div>
+                <div class="week__body">
+                    <div class="week__body-inner">
+                        <div class="week__section">
+                            <h4 class="week__section-title">📚 Contenidos Académicos</h4>
+                            <ul class="week__list">
+                                <li>Sintaxis, condicionales, bucles, listas, tuplas y diccionarios.</li>
+                                <li>Funciones imperativas, retornos de valor y módulos.</li>
+                                <li>POO en Python: Clases, objetos, constructores, atributos e instancias.</li>
+                                <li>Encapsulamiento, herencia múltiple, polimorfismo y manejo de excepciones.</li>
+                            </ul>
+                        </div>
+                        <div class="week__section">
+                            <h4 class="week__section-title">🎯 Propósito Pedagógico</h4>
+                            <ul class="week__purpose-list">
+                                <li>Dominar Python como lenguaje flexible para desarrollo Backend.</li>
+                                <li>Aplicar principios de diseño orientado a objetos para garantizar legibilidad y código mantenible.</li>
+                            </ul>
+                        </div>
+                        <div class="week__reflection">
+                            <h4 class="week__reflection-title">💭 Zona de Reflexión</h4>
+                            <div class="week__reflection-item">
+                                <p class="week__reflection-q">¿Qué aprendí?</p>
+                                <p class="week__reflection-a">El uso de herencia múltiple y polimorfismo en Python, además del manejo estructurado de excepciones para robustecer el código.</p>
+                            </div>
+                            <div class="week__reflection-item">
+                                <p class="week__reflection-q">¿Qué dificultades enfrenté y cómo las superé?</p>
+                                <p class="week__reflection-a">El orden de resolución de métodos (MRO) en herencia múltiple; lo superé usando la función super() correctamente.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
 
-                <!-- GitHub -->
-                <a href="https://github.com/carbajalaranaalexander-ship-it" 
-                   target="_blank" 
-                   rel="noopener noreferrer"
-                   class="bg-slate-900 hover:bg-slate-800 border border-slate-800 text-slate-300 px-4 py-2.5 rounded-xl transition flex items-center gap-2">
-                    <span>🐙</span> GitHub
-                </a>
+        <!-- ── SEMANA 11 ── -->
+        <article class="week week--backend fade-in">
+            <div class="week__dot"><span class="week__dot-inner"></span></div>
+            <div class="week__card">
+                <div class="week__header">
+                    <div class="week__header-left">
+                        <span class="week__number">SEM 11</span>
+                        <h3 class="week__title">Introducción al Framework Django: Arquitectura MTV y ORM</h3>
+                    </div>
+                    <span class="week__toggle">▼</span>
+                </div>
+                <div class="week__body">
+                    <div class="week__body-inner">
+                        <div class="week__section">
+                            <h4 class="week__section-title">📚 Contenidos Académicos</h4>
+                            <ul class="week__list">
+                                <li>Patrón de arquitectura MTV (Model-Template-View) vs MVC.</li>
+                                <li>Gestión de proyectos, URLs, vistas basadas en clases/funciones y plantillas.</li>
+                                <li>Modelo de datos: ORM, tipos de campos y API de consultas a Base de Datos.</li>
+                                <li>Laboratorio 11: Desarrollo de vistas, plantillas y modelos en Django.</li>
+                            </ul>
+                        </div>
+                        <div class="week__section">
+                            <h4 class="week__section-title">🎯 Propósito Pedagógico</h4>
+                            <ul class="week__purpose-list">
+                                <li>Aprender un framework backend de alto nivel bajo el principio "batteries-included".</li>
+                                <li>Interactuar con bases de datos relacionales sin escribir SQL crudo mediante el ORM.</li>
+                            </ul>
+                        </div>
+                        <div class="week__reflection">
+                            <h4 class="week__reflection-title">💭 Zona de Reflexión</h4>
+                            <div class="week__reflection-item">
+                                <p class="week__reflection-q">¿Qué aprendí?</p>
+                                <p class="week__reflection-a">La desacoplación del patrón MTV de Django y el uso del ORM para abstraer la persistencia de datos.</p>
+                            </div>
+                            <div class="week__reflection-item">
+                                <p class="week__reflection-q">¿Qué dificultades enfrenté y cómo las superé?</p>
+                                <p class="week__reflection-a">Comprender las migraciones del ORM; lo solucioné revisando la secuencia de comandos makemigrations y migrate.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
 
-                <!-- LinkedIn -->
-                <a href="www.linkedin.com/in/alexander-carbajal-arana-6428b7413" 
-                   target="_blank" 
-                   rel="noopener noreferrer"
-                   class="bg-blue-600/10 hover:bg-blue-600 border border-blue-500/20 text-blue-400 hover:text-white px-4 py-2.5 rounded-xl transition flex items-center gap-2">
-                    <span>💼</span> LinkedIn
-                </a>
+        <!-- ── SEMANA 12 ── -->
+        <article class="week week--backend fade-in">
+            <div class="week__dot"><span class="week__dot-inner"></span></div>
+            <div class="week__card">
+                <div class="week__header">
+                    <div class="week__header-left">
+                        <span class="week__number">SEM 12</span>
+                        <h3 class="week__title">Formularios, Panel de Administración, Middleware y Seguridad</h3>
+                    </div>
+                    <span class="week__toggle">▼</span>
+                </div>
+                <div class="week__body">
+                    <div class="week__body-inner">
+                        <div class="week__section">
+                            <h4 class="week__section-title">📚 Contenidos Académicos</h4>
+                            <ul class="week__list">
+                                <li>Gestión de formularios: Validación y sanitización de datos.</li>
+                                <li>Django Admin: Personalización y registro de modelos avanzados.</li>
+                                <li>Middleware, sesiones, autenticación y autorización de usuarios.</li>
+                                <li>Laboratorio 12: Desarrollo de un sistema web backend robusto.</li>
+                            </ul>
+                        </div>
+                        <div class="week__section">
+                            <h4 class="week__section-title">🎯 Propósito Pedagógico</h4>
+                            <ul class="week__purpose-list">
+                                <li>Proteger las aplicaciones web contra vulnerabilidades comunes (XSS, CSRF, Inyecciones).</li>
+                                <li>Aprovechar las herramientas administrativas autogeneradas para agilizar la gestión de datos.</li>
+                            </ul>
+                        </div>
+                        <div class="week__reflection">
+                            <h4 class="week__reflection-title">💭 Zona de Reflexión</h4>
+                            <div class="week__reflection-item">
+                                <p class="week__reflection-q">¿Qué aprendí?</p>
+                                <p class="week__reflection-a">A implementar autenticación basada en sesiones, personalizar la interfaz de Django Admin y sanitizar entradas de usuario.</p>
+                            </div>
+                            <div class="week__reflection-item">
+                                <p class="week__reflection-q">¿Qué dificultades enfrenté y cómo las superé?</p>
+                                <p class="week__reflection-a">Configurar Middlewares personalizados; lo superé trazando la ejecución de la petición antes y después de la vista.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
 
+        <!-- ── SEMANA 13 ── -->
+        <article class="week week--backend fade-in">
+            <div class="week__dot"><span class="week__dot-inner"></span></div>
+            <div class="week__card">
+                <div class="week__header">
+                    <div class="week__header-left">
+                        <span class="week__number">SEM 13</span>
+                        <h3 class="week__title">Diseño de APIs RESTful con Django REST Framework</h3>
+                    </div>
+                    <span class="week__toggle">▼</span>
+                </div>
+                <div class="week__body">
+                    <div class="week__body-inner">
+                        <div class="week__section">
+                            <h4 class="week__section-title">📚 Contenidos Académicos</h4>
+                            <ul class="week__list">
+                                <li>Principios REST, APIs de Hipermedios y HATEOAS.</li>
+                                <li>Serialización de modelos, paginación, filtrado y Throttling.</li>
+                                <li>Ruteadores, ViewSets, gestión de AJAX, tokens CSRF y CORS.</li>
+                                <li>Laboratorio 13: Creación e integración de APIs RESTful backend.</li>
+                            </ul>
+                        </div>
+                        <div class="week__section">
+                            <h4 class="week__section-title">🎯 Propósito Pedagógico</h4>
+                            <ul class="week__purpose-list">
+                                <li>Exponer servicios web estándares consumibles por aplicaciones cliente (SPA, Móviles).</li>
+                                <li>Asegurar la interoperabilidad y el desacoplamiento entre el cliente y el servidor.</li>
+                            </ul>
+                        </div>
+                        <div class="week__reflection">
+                            <h4 class="week__reflection-title">💭 Zona de Reflexión</h4>
+                            <div class="week__reflection-item">
+                                <p class="week__reflection-q">¿Qué aprendí?</p>
+                                <p class="week__reflection-a">El proceso de serialización para convertir instancias de base de datos a JSON y la habilitación de política CORS para clientes web.</p>
+                            </div>
+                            <div class="week__reflection-item">
+                                <p class="week__reflection-q">¿Qué dificultades enfrenté y cómo las superé?</p>
+                                <p class="week__reflection-a">Bloqueos de CORS en peticiones cliente; lo resolví configurando adecuadamente el paquete django-cors-headers.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════
+         FASE 3 — DEVOPS & PROYECTO INTEGRADOR  (Semanas 14–15)
+         ═══════════════════════════════════════════════════════ -->
+    <div class="phase-header fade-in">
+        <span class="phase-header__line"></span>
+        <span class="phase-header__badge phase-header__badge--devops">Fase 03</span>
+        <h2 class="phase-header__title">DevOps, Microservicios y Proyecto Integrador</h2>
+        <span class="phase-header__line"></span>
+    </div>
+
+    <section class="timeline">
+        <div class="timeline__track"></div>
+
+        <!-- ── SEMANA 14 ── -->
+        <article class="week week--devops fade-in">
+            <div class="week__dot"><span class="week__dot-inner"></span></div>
+            <div class="week__card">
+                <div class="week__header">
+                    <div class="week__header-left">
+                        <span class="week__number">SEM 14</span>
+                        <h3 class="week__title">Arquitectura de Microservicios, Docker y Kubernetes</h3>
+                    </div>
+                    <span class="week__toggle">▼</span>
+                </div>
+                <div class="week__body">
+                    <div class="week__body-inner">
+                        <div class="week__section">
+                            <h4 class="week__section-title">📚 Contenidos Académicos</h4>
+                            <ul class="week__list">
+                                <li>Introducción a microservicios: Diseño, comunicación y bases de datos independientes.</li>
+                                <li>Contenedorización de microservicios con Docker.</li>
+                                <li>Orquestación básica con Kubernetes: Monitoreo, protección y escalado.</li>
+                                <li>Consumo distribuido de microservicios.</li>
+                            </ul>
+                        </div>
+                        <div class="week__section">
+                            <h4 class="week__section-title">🎯 Propósito Pedagógico</h4>
+                            <ul class="week__purpose-list">
+                                <li>Evolucionar de aplicaciones monolíticas a arquitecturas altamente escalables.</li>
+                                <li>Estandarizar entornos de ejecución mediante contenedores de software.</li>
+                            </ul>
+                        </div>
+                        <div class="week__reflection">
+                            <h4 class="week__reflection-title">💭 Zona de Reflexión</h4>
+                            <div class="week__reflection-item">
+                                <p class="week__reflection-q">¿Qué aprendí?</p>
+                                <p class="week__reflection-a">A aislar servicios independientes en contenedores Docker y entender los fundamentos de orquestación con Kubernetes.</p>
+                            </div>
+                            <div class="week__reflection-item">
+                                <p class="week__reflection-q">¿Qué dificultades enfrenté y cómo las superé?</p>
+                                <p class="week__reflection-a">La comunicación en red entre contenedores aislados; lo resolví creando Docker Networks personalizadas y Docker Compose.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <!-- ── SEMANA 15 ── -->
+        <article class="week week--devops fade-in">
+            <div class="week__dot"><span class="week__dot-inner"></span></div>
+            <div class="week__card">
+                <div class="week__header">
+                    <div class="week__header-left">
+                        <span class="week__number">SEM 15</span>
+                        <h3 class="week__title">Proyecto Integrador, Investigación y Responsabilidad Social (RSU)</h3>
+                    </div>
+                    <span class="week__toggle">▼</span>
+                </div>
+                <div class="week__body">
+                    <div class="week__body-inner">
+                        <div class="week__section">
+                            <h4 class="week__section-title">📚 Contenidos Académicos</h4>
+                            <ul class="week__list">
+                                <li>Exposición final del proyecto de investigación web.</li>
+                                <li>Sustentación de impacto en Responsabilidad Social Universitaria (RSU).</li>
+                                <li>Evaluación de Logro 02: Sustentación y entrega final del sistema.</li>
+                            </ul>
+                        </div>
+                        <div class="week__section">
+                            <h4 class="week__section-title">🎯 Propósito Pedagógico</h4>
+                            <ul class="week__purpose-list">
+                                <li>Consolidar todos los conocimientos de Frontend, Backend, DevOps y Bases de Datos en un producto real.</li>
+                                <li>Demostrar el valor social e investigativo de la solución de ingeniería construida.</li>
+                            </ul>
+                        </div>
+                        <div class="week__reflection">
+                            <h4 class="week__reflection-title">💭 Zona de Reflexión</h4>
+                            <div class="week__reflection-item">
+                                <p class="week__reflection-q">¿Qué aprendí?</p>
+                                <p class="week__reflection-a">A integrar una arquitectura completa end-to-end, argumentando técnica y socialmente los beneficios del sistema final.</p>
+                            </div>
+                            <div class="week__reflection-item">
+                                <p class="week__reflection-q">¿Qué dificultades enfrenté y cómo las superé?</p>
+                                <p class="week__reflection-a">Articular la parte técnica con el impacto social RSU; lo solucioné destacando métricas de optimización y beneficio para el usuario final.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <!-- ── MILESTONE: Evaluación de Logro 02 ── -->
+        <div class="milestone milestone--logro2 fade-in">
+            <div class="milestone__dot">🎓</div>
+            <div class="milestone__card">
+                <div>
+                    <p class="milestone__text">Evaluación de Logro 02 — Curso Completado</p>
+                    <p class="milestone__sub">Sustentación y entrega final del sistema integrador: Frontend + Backend + DevOps + RSU.</p>
+                </div>
             </div>
         </div>
+    </section>
 
-        <!-- Créditos finales -->
-        <p class="text-center text-[10px] text-slate-600 mt-8 font-mono">
-            &copy; 2026 ALE.DEV | Diseñado con Tailwind CSS Engine para la UNCP.
-        </p>
+    <!-- ══════════ SYNTHESIS ══════════ -->
+    <section class="synthesis fade-in">
+        <div class="synthesis__card">
+            <h2 class="synthesis__title">📜 Síntesis del Aprendizaje y Autoevaluación General</h2>
+            <p class="synthesis__text">
+                A lo largo de estas 15 semanas se ha logrado una progresión completa desde los fundamentos de la web
+                (HTML, CSS, JS) hasta arquitecturas complejas distribuidas en la nube (Django REST, Docker, Kubernetes).
+                La combinación de práctica en laboratorios y la constante reflexión metacognitiva ha permitido consolidar
+                competencias profesionales alineadas a los estándares de desarrollo de software actual.
+            </p>
+        </div>
+    </section>
+
+    <!-- ══════════ FOOTER ══════════ -->
+    <footer class="footer">
+        <div class="footer__card">
+            <div>
+                <h3 class="footer__cta-title">¿CONECTAMOS?</h3>
+                <p class="footer__cta-sub">Disponible para proyectos de software, desarrollo frontend y colaboraciones académicas en la UNCP.</p>
+            </div>
+            <div class="footer__links">
+                <a href="https://wa.me/51915944157?text=Hola%20Ale,%20vi%20tu%20portafolio%20frontend!"
+                   target="_blank" rel="noopener noreferrer" class="footer__link footer__link--wa">
+                    💬 WhatsApp
+                </a>
+                <a href="https://github.com/carbajalaranaalexander-ship-it"
+                   target="_blank" rel="noopener noreferrer" class="footer__link footer__link--gh">
+                    🐙 GitHub
+                </a>
+                <a href="https://www.linkedin.com/in/alexander-carbajal-arana-6428b7413"
+                   target="_blank" rel="noopener noreferrer" class="footer__link footer__link--li">
+                    💼 LinkedIn
+                </a>
+            </div>
+        </div>
+        <p class="footer__copy">&copy; 2026 ALE.DEV | Portafolio Académico — Universidad Nacional del Centro del Perú.</p>
     </footer>
+
+    <!-- Scripts -->
+    <script src="./js/main.js"></script>
+</body>
 
 </html>
